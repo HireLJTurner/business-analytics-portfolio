@@ -32,6 +32,8 @@ Analyzed 5,000 training employee records using SQL to identify workforce trends,
 
 - [Project overview, findings, and documentation](01-Employee-Benefits-Analytics/README.md)
 - [SQL queries](01-Employee-Benefits-Analytics/queries.sql)
+- [Interactive workforce dashboard (HTML)](01-Employee-Benefits-Analytics/dashboard.html) — download the file and open it in a browser to explore by department.
+- [Dashboard aggregate SQL](01-Employee-Benefits-Analytics/dashboard_aggregates.sql)
 - [Training dataset and documentation](datasets/README.md)
 - [SQLite database](datasets/IT697_Business_Operations.sqlite)
 

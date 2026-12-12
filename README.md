@@ -1,70 +1,75 @@
-# Business Analytics Portfolio | Llana Turner
+# Llana Turner | Business Analytics Portfolio
 
-## About Me
+**Business Analytics · Workforce Analytics · Operations · Project Management**
 
-I am a business professional with more than 13 years of experience in customer success, benefits administration, account management, project implementation, and operational reporting.
+Welcome to my portfolio. I bring 13+ years of experience in customer success, employee benefits administration, account management, project implementation, and operational reporting. I am building on this experience with SQL, data analytics, and business intelligence to translate complex data into practical business decisions.
 
-I am currently pursuing a master's degree in Project Management and Operations at Southern New Hampshire University while expanding my technical capabilities in SQL, data analytics, business intelligence, and process improvement.
+I am currently pursuing a Master's in Project Management and Operations at Southern New Hampshire University (SNHU). This portfolio showcases the application of analytical techniques to realistic business problems through graduate coursework, experiential learning, and independent projects.
 
-## Technical Skills
-
-- SQL and SQLite
-- Microsoft Excel
-- Data Analysis and Reporting
-- Data Validation and Reconciliation
-- Workforce Analytics
-- HRIS and Workday
-- Business Process Improvement
-- Project Management
-- GitHub
-
-## Analytics Portfolio Projects
+## Featured Project
 
 ### 01 — Employee Benefits & Workforce Analytics
 
-**Status:** Completed — Foundational SQL Analysis
+**Status:** Foundational SQL analysis completed | December 2026
 
-Analyzed a training database containing 5,000 employee records to identify workforce trends, compensation distributions, benefits eligibility, and departmental staffing levels.
+**Business question:** How can workforce data support benefits eligibility auditing, staffing decisions, compensation analysis, and enrollment planning?
 
-| Business Metric | Result |
+Analyzed 5,000 training employee records using SQL to identify workforce trends, measure benefits eligibility, evaluate compensation, and compare departmental staffing.
+
+| Key metric | Result |
 |---|---:|
 | Employee records analyzed | 5,000 |
-| Active employees | 4,396 |
-| Benefits-eligible employees | 3,705 |
-| Benefits eligibility rate | 74.10% |
+| Active employees | 4,396 (87.92%) |
+| Benefits-eligible employees | 3,705 (74.10%) |
 | Average annual salary | $93,338.69 |
+| Employees earning over $100,000 | 2,232 (44.64%) |
 | Departments analyzed | 25 |
 | SQL exercises completed | 10 |
 
-**Tools:** SQL, SQLite, DB Browser for SQLite and GitHub.
+**Business insights:** Department 17 has the largest workforce and benefits-eligible population. Eligibility and headcount reports can help prioritize reconciliation, enrollment planning, and workforce reporting. The findings describe training data, not actual employee records.
 
-[View Project Documentation](01-Employee-Benefits-Analytics/README.md)
+**SQL techniques:** Filtering, aggregation, distinct values, grouping, sorting, ranking with LIMIT, and data validation.
 
-[View SQL Queries](01-Employee-Benefits-Analytics/queries.sql)
+- [Project overview, findings, and documentation](01-Employee-Benefits-Analytics/README.md)
+- [SQL queries](01-Employee-Benefits-Analytics/queries.sql)
+- [Training dataset and documentation](datasets/README.md)
+- [SQLite database](datasets/IT697_Business_Operations.sqlite)
 
-## Professional Focus
+## Portfolio Roadmap
 
-- Business Analysis
-- Operations Analysis
-- HRIS and Benefits Analytics
-- Project Management
-- Business Intelligence
-- Process Improvement
-- Data-Driven Decision-Making
+| Project | Business focus | Status |
+|---|---|---|
+| Employee Benefits & Workforce Analytics | Eligibility, compensation, headcount, workforce reporting | Foundational analysis complete |
+| Customer Success Analytics | Retention, churn, customer satisfaction, adoption | Planned |
+| Business Operations Analytics | Operational KPIs, productivity, process improvement | Planned |
+| Project Management Analytics | Budgets, schedules, resource allocation, variance | Planned |
 
-## Education
+## Technical & Business Skills
+
+| Area | Skills |
+|---|---|
+| Data analytics | SQL, SQLite, data extraction, aggregation, validation, reconciliation |
+| Reporting | Microsoft Excel, KPI reporting, workforce analysis |
+| Business systems | Workday, HRIS, employee benefits administration |
+| Operations | Business process improvement, project implementation, customer success |
+| Tools | DB Browser for SQLite, GitHub |
+
+## Education & Professional Development
 
 **Southern New Hampshire University**
 
-- Master's Degree in Project Management and Operations — In Progress
-- Bachelor's Degree — Marketing and Digital Media Concentration
+- Master's in Project Management and Operations — In progress
+- Bachelor's degree — Marketing and Digital Media concentration
+- IT-697 Experiential Learning — SQL and business analytics
 
-## Professional Development
+## Professional Focus
 
-This portfolio documents the practical application of technical and analytical skills developed through graduate coursework, experiential learning, independent training, and business case studies.
+Business analysis, operations analysis, HRIS and benefits analytics, business intelligence, project management, and data-driven process improvement.
 
-All projects use training data for educational and professional development purposes.
+## About the Data
 
-## Author
+All datasets in this portfolio are used for educational and professional development purposes. Project results are illustrative of analytical methods, not claims about actual organizations or employees.
 
-Llana Turner
+---
+
+**Llana Turner** | Business Analytics Portfolio
